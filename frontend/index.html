@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestor</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header>
+      <nav id="nav">
+        <h1>Gestor</h1>
+        <div id="buttons">
+          <button class="btn" id="cerrar">Cerrar Sesion</button>
+          <button class="mb">
+            <img class="imb" src="img/menu.png" alt="menu" />
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section id="tareas">
+        <section id="filtro">
+          <input type="text" id="buscador" placeholder="Buscar..." />
+          <div class="s">
+            <p>Prioridad</p>
+            <select class="filtrop fl">
+              <option value="todos">Todos</option>
+              <option value="baja">Baja</option>
+              <option value="media">Media</option>
+              <option value="alta">Alta</option>
+            </select>
+          </div>
+          <div class="s">
+            <p>Estado</p>
+            <select class="filtroe fl">
+              <option class="filtroe activo" value="todos">Todos</option>
+              <option value="pendiente">Pendiente</option>
+              <option value="en_proceso">En proceso</option>
+              <option value="terminada">Terminada</option>
+            </select>
+          </div>
+          <button class="btn cnt">Crear tarea</button>
+        </section>
+        <dialog class="editarr dialog"></dialog>
+        <section>
+          <dialog id="newTask">
+            <form id="formNewTask">
+              <h2>Crear tarea</h2>
+              <input
+                type="text"
+                id="nombreS"
+                placeholder="Nombre de la tarea"
+                required
+              />
+              <input
+                type="text"
+                id="descripcionS"
+                placeholder="Descripción"
+                required
+              />
+              <p>Prioridad</p>
+              <select name="Prioridad" id="prioridadS">
+                <option value="baja">Baja</option>
+                <option value="media">Media</option>
+                <option value="alta">Alta</option>
+              </select>
+              <button type="submit" class="btn submit">Crear</button>
+              <button type="button" class="btn submit cerrarr">Cancelar</button>
+            </form>
+          </dialog>
+        </section>
+        <div id="contT">
+          <div class="td">
+            <h3>Tareas pendientes</h3>
+            <section class="tc" id="pendTasks"></section>
+          </div>
+          <div class="td">
+            <h3>Tareas en proceso</h3>
+            <section class="tc" id="prepTasks"></section>
+          </div>
+          <div class="td">
+            <h3>Tareas terminadas</h3>
+            <section class="tc" id="finishedTasks"></section>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>

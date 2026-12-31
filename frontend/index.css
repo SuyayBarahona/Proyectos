@@ -1,0 +1,322 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+    font-family: "PT Sans",sans-serif;
+    font-weight: 200;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scrollbar-width: none;
+}
+body{
+    background-color: #465896;
+}
+
+#nav{
+    background-color: #3A4978;
+    color: white;
+    padding: 20px;
+    height: 15vh;
+}
+
+.tarea{
+    display: flex;
+    flex-direction: column;
+    background-color: #3A4978;
+    border-radius: 8px;
+    margin: 5px;
+    color: white;
+    padding: 10px;
+    min-height: 150px;
+    width: 160px;
+    justify-content: space-between;
+    align-items: center;
+    overflow-wrap: anywhere; 
+}
+
+.btn{
+    border: none;
+    color: white;
+    border-radius: 5px;
+    padding: 4px;
+    width: 100%;
+    background-color: #85A3FF;
+    transition: background-color 0.2s ease;
+}
+.btn:hover{
+    background-color:#a2b9ff ;
+}
+
+#contT{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 10px;
+    color: white;
+}
+
+.columna h2{
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.tc{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    justify-content: center;
+    padding: 5px;
+    border-radius: 8px;
+    gap: 10px;
+    height: 100vh;
+    background-color: #85A3FF;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+#filtro{
+    padding: 10px 25px;
+    padding-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    
+}
+
+input{
+    border: 0;
+    border-radius: 8px;
+    height: 25px;
+    width: 300px;
+    padding: 10px;
+    transition: background-color 0.4s ease;
+}
+
+input:focus{
+    border: none;
+    outline: none;
+    background-color: rgb(233, 233, 233);
+}
+
+select{
+    margin: 10px;
+    width: 100px;
+    height: 25px;
+    border: none;
+    border-radius: 8px;
+}
+
+select:focus{
+    outline: none;
+}
+
+
+.submit{
+    width: 100px;
+}
+
+.tbut{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+#filtro, #formNewTask, #editForm{
+    flex-wrap: wrap;
+}
+
+#editForm{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 10px 20px;
+}
+
+
+
+
+
+#cerrar{
+    width: 100px;
+    height: 30px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.editForm{
+    display: flex;
+    flex-direction: column;
+    background-color: #3A4978;
+    padding: 20px;
+    gap: 15px;
+    margin: auto;
+    color: white;
+    align-items: center;
+    justify-content: center;
+}
+
+.dialog{
+    margin: auto;
+    border: none;
+    border-radius: 10px;
+
+}
+
+.dialog::backdrop{
+    background-color: rgba(0, 0, 0, 0.315);
+}
+
+#newTask{
+    margin: auto;
+    border: none;
+    border-radius: 10px;
+    color: white;
+}
+
+#formNewTask{
+    display: flex;
+    flex-direction: column;
+    background-color: #3A4978;
+    padding: 20px;
+    gap: 15px;
+    margin: auto;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    color: white;
+
+}
+
+#newTask::backdrop{
+    background-color: rgba(0, 0, 0, 0.315);
+}
+
+.cnt{
+    width: 150px;
+    margin: 10px;
+}
+
+.lo{
+    width: 250px;
+    height: 30px;
+}
+
+.formlr{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    background-color: #3A4978;
+    border-radius: 10px;
+    width: 600px;
+    height: 400px;
+    margin: auto 0;
+    padding: 30px;
+}
+
+.gol{
+    display: flex;
+    height: 100%;
+    width: 100%;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.link{
+    text-decoration: none;
+    color: white;
+}
+
+
+
+.td{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.td h3{
+    align-self: center;
+    padding: 5px;
+}
+
+.s{
+    display: flex;
+    align-items: center;
+    margin: 0 20px;
+}
+
+.mb{
+    background-color: transparent;
+    height: 30px;
+    width: 30px;
+    border: none;
+    display: none;
+}
+.imb{
+    height: 30px;
+    width: 30px;
+}
+#buttons{
+    display: flex;
+    gap: 10px;
+}
+
+@media (max-width: 800px){
+    .mb{
+        display: block;
+    }
+    #contT{
+        grid-template-columns: 1fr;
+        padding-top: 0;
+    }
+    .tc{
+        min-height: 150px;
+    }
+
+    #filtro{
+        justify-content: center;
+        display: none;
+    }
+    .td:not(:has(.tarea)){
+        display: none;
+    }
+    .tc{
+        height: auto;
+    }
+
+    #filtro.activo{
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        background-color: #2c3c69;
+    }
+    .formlr{
+        width: 100%;
+    }
+    .gol{
+        padding: 10px;
+    }
+}
+
+@media (max-width:380px){
+    .tarea{
+        width: 100%;
+    }
+    input{
+        width: 90%;
+    }
+
+    .lo{
+        width: 90%;
+    }
+
+}
